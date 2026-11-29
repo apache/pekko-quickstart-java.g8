@@ -52,3 +52,9 @@ The generated sbt project uses the Apache Pekko Scalafmt configuration and Java 
 Run `sbt applyCodeStyle` to format source and build files, then
 `sbt checkCodeStyle` to check formatting. Run these tasks on JDK 17 or later. Java import sorting is disabled.
 These tasks do not format generated managed sources. Maven and Gradle build configurations are unchanged.
+
+## Contributing to this template
+
+Use a descriptive title for pull requests to this template repository.
+A prefix such as `fix:` or `doc:` is optional. Individual commits do not need a prefix.
+Maintainers can edit the final commit subject when squash-merging.
