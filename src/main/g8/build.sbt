@@ -15,7 +15,7 @@ fork := true
 libraryDependencies ++= Seq(
   "org.apache.pekko" %% "pekko-actor-typed" % pekkoVersion,
   "org.apache.pekko" %% "pekko-actor-testkit-typed" % pekkoVersion,
-  "ch.qos.logback" % "logback-classic" % "1.6.8",
+  "ch.qos.logback" % "logback-classic" % "1.6.10",
   "org.junit.jupiter" % "junit-jupiter" % "6.1.3" % Test,
   "com.github.sbt.junit" % "jupiter-interface" % JupiterKeys.jupiterVersion.value % Test)
 
